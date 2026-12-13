@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花生游戏厅 · lpeanut.games</title>
+<meta name="description" content="在线游玩《立方扫雷》和《山海初见卡包》。">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;background:#f7f6f0;color:#182b38;font-family:system-ui,"Microsoft YaHei",sans-serif;display:grid;place-items:center}
+main{width:min(92%,924px);padding:44px 0 68px}
+header,.info,.name{display:flex;align-items:center}
+header,.info{justify-content:space-between}
+header{padding-bottom:24px}
+.name{gap:12px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(21px,3vw,29px);letter-spacing:.04em}
+small{font:600 13px ui-monospace,monospace;color:#586774}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+a{background:white;color:inherit;box-shadow:0 5px 0 #182b38;border:2px solid #182b38;border-radius:22px;text-decoration:none;overflow:hidden;transition:transform .18s}
+a:focus-visible{outline:4px solid #0070b1;outline-offset:7px}
+.art{overflow:hidden;position:relative;aspect-ratio:1.56;border-bottom:2px solid #182b38;background:linear-gradient(#7ed2ff,#d9f6ff)}
+.art svg{width:100%;height:100%}
+.packs{background:linear-gradient(#0b34472b,#11213651),url(./deckValleyBg.jpg) center 46%/cover}
+.packs img{position:absolute;height:79%;top:11%;left:50%;clip-path:polygon(11% 3%,89% 3%,88% 51%,89% 96%,11% 96%,12% 51%);transform:translateX(-28%) rotate(12deg)}
+.packs img+img{transform:translateX(-72%) rotate(-10deg)}
+.info{gap:8px;padding:22px 24px}
+h2{font-size:clamp(21px,2.4vw,26px)}
+p{font-size:14px;color:#536273;margin-top:6px}
+.arrow{background:#ffdb66;border:2px solid #182b38;display:grid;place-items:center;width:43px;height:43px;border-radius:50%;flex-shrink:0}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){a:hover{transform:translateY(-5px)}}
+@media(max-width:680px){main{width:min(90%,428px);padding:26px 0 36px}nav{grid-template-columns:1fr;gap:22px}.art{aspect-ratio:1.95}.info{padding:15px 18px}header{padding-bottom:18px}small{font-size:11px}p{font-size:13px}.name{gap:7px}.name svg{width:34px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="name"><svg aria-hidden="true" width="42" height="38" viewBox="0 0 42 38" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path fill="#ffdb66" d="M13 6h16q7 0 9 10l2 10c1 6-5 9-9 5l-5-5H16l-5 5c-4 4-10 1-9-5l2-10Q6 6 13 6Z"/><path d="M9 16h8m-4-4v8m14-2h.5m4-5h.5"/></svg><h1>花生游戏厅</h1></div><small>lpeanut.games</small></header>
+<nav aria-label="选择游戏">
+<a href="./cube/">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 440 280" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<path id="cloud" fill="white" opacity=".72" d="M-64 0a21 21 0 0 1 21-21q9-38 48-26 18 6 21 25Q61-29 66 0Z"/>
+<g id="unit" stroke="#164469" stroke-width="2.4" stroke-linejoin="round">
+<path fill="#ecffff" d="M0 0 30 15 0 30-30 15Z"/>
+<path fill="#45b9e9" d="M-30 15 0 30V64L-30 49Z"/>
+<path fill="#2c74ba" d="M30 15 0 30V64L30 49Z"/>
+</g>
+<g id="line"><use href="#unit"/><use href="#unit" x="30" y="15"/><use href="#unit" x="60" y="30"/></g>
+<g id="layer"><use href="#line"/><use href="#line" x="-30" y="15"/><use href="#line" x="-60" y="30"/></g>
+</defs>
+<use href="#cloud" transform="translate(35 172)"/><use href="#cloud" transform="translate(420 114) scale(1.4)"/>
+<use href="#cloud" transform="translate(340 230) scale(.55)"/>
+<ellipse cx="220" cy="252" rx="87" ry="11" fill="#3478a4" opacity=".19"/>
+<g transform="translate(220 42)"><use href="#layer" y="68"/><use href="#layer" y="34"/><use href="#layer"/>
+<g transform="translate(0 45)" stroke="#18394c" stroke-linejoin="round"><ellipse rx="12" ry="5" fill="#ffce55" stroke-width="3"/><path stroke-width="5" d="M0 0V-60"/><path fill="#ff5f4e" stroke-width="3" d="M0-60 42-47 0-34Z"/></g></g>
+<path fill="#fff" d="m109 57 4 13 13 4-13 4-4 13-4-13-13-4 13-4zm219 94 3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
+</svg>
+</div>
+<div class="info"><div><h2>立方扫雷</h2><p>旋转方块，找出藏在各层的雷。</p></div><span class="arrow" aria-hidden="true"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+</a>
+<a href="./shanhai/">
+<div class="art packs" aria-hidden="true"><img src="./goldFoil.jpg" alt=""><img src="./foil.jpg" alt=""></div>
+<div class="info"><div><h2>山海初见卡包</h2><p>拆开卡包，收集六十张山海异兽卡。</p></div><span class="arrow" aria-hidden="true"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+</a>
+</nav>
+</main>
+</body>
+</html>
